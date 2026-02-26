@@ -1,5 +1,4 @@
 Procfile
-.env
 dist/
 build/
 venv/
@@ -31,3 +30,5 @@ WebAPP/References/wijmoOLD/
 WebAPP/References/wijmo/DistributionKey.txt
 WebAPP/References/wijmo/licence.js
 app.spec
+config.bat
+node_modules

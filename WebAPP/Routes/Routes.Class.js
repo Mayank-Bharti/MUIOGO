@@ -1,6 +1,9 @@
 import { Osemosys } from "../../Classes/Osemosys.Class.js";
 import { Message } from "../../Classes/Message.Class.js";
 import { Model } from "./Routes.Model.js";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export class Routes {
     static Load(casename) {

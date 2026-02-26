@@ -124,6 +124,8 @@ if __name__ == '__main__':
         #waitress server
         #prod server
         from waitress import serve
+import utils.transport
+import utils.session
         serve(app, host='127.0.0.1', port=port)
     else:
         #HEROKU
